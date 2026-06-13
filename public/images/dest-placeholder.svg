@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2b6cb0" />
+      <stop offset="1" stop-color="#81e6d9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <g fill="rgba(255,255,255,0.9)" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="48">
+    <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle">Image Coming Soon</text>
+    <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="28" fill="rgba(255,255,255,0.85)">Local placeholder</text>
+  </g>
+</svg>
