@@ -1,33 +1,61 @@
-# travel-booking-platform
+# Travel Booking Platform
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+A modern **Next.js** travel booking platform UI that lets users explore curated destinations, filter by trip type/budget/duration, and open a booking modal.
 
-## Built with v0
+## Features
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+- **Featured destinations grid** (with hover cards + rating, tags, and pricing)
+- **Filters** for budget, duration, and travel type
+- **Booking modal** for selected destination
+- **Responsive UI** and accessible components
+- **Remote image support** (configured in `next.config.mjs` for the provided image URLs)
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_m7OYwkSSXx0pzkRkA6t1xt5WIGv7)
+## Tech Stack
 
-## Getting Started
+- Next.js (App Router)
+- React + TypeScript
+- Tailwind CSS
+- next/image for image optimization (with remotePatterns)
 
-First, run the development server:
+## Project Structure
+
+- `app/` - Next.js pages (Home, Destinations, About, Contact, Packages)
+- `components/` - Reusable UI components (hero, destinations grid, booking modal, etc.)
+- `lib/` - Data sources and utilities (e.g., `destinations-data.ts`)
+
+## Setup & Run Locally
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- http://localhost:3000
 
-## Learn More
+## Build
 
-To learn more, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+## Notes
+
+- Remote images require domain configuration in `next.config.mjs` under `images.remotePatterns`.
+- Destination images are defined in `lib/destinations-data.ts`.
+
+## Deployment
+
+Works well with Vercel / any Next.js hosting platform.
+
+## License
+
+MIT (or replace with your preferred license)
